@@ -1,1 +1,80 @@
 # neverlo9selua
+
+# NeverLose Lua API
+
+Lua API documentation for NeverLose. Start with the compatibility table; the newer reference is only partially implemented.
+
+- [Compatibility](https://github.com/krep35288/blob/main/docs/compatibility.md)
+- [Getting started](https://github.com/krep35288/blob/main/docs/getting-started.md)
+- [Existing API reference](https://github.com/krep35288/blob/main/docs/legacy-api.md)
+
+## New reference specification
+
+Converted from the supplied `docs.zip`. API pages marked reference-only are not implemented merely because they appear here.
+
+- [data / filesystem](https://github.com/krep35288/blob/main/docs/new-api/data/filesystem.md)
+- [data / json](https://github.com/krep35288/blob/main/docs/new-api/data/json.md)
+- [data / msgpack](https://github.com/krep35288/blob/main/docs/new-api/data/msgpack.md)
+- [engine / console](https://github.com/krep35288/blob/main/docs/new-api/engine/console.md)
+- [engine / engine](https://github.com/krep35288/blob/main/docs/new-api/engine/engine.md)
+- [engine / entity](https://github.com/krep35288/blob/main/docs/new-api/engine/entity.md)
+- [engine / globals](https://github.com/krep35288/blob/main/docs/new-api/engine/globals.md)
+- [engine / memory](https://github.com/krep35288/blob/main/docs/new-api/engine/memory.md)
+- [engine / nav](https://github.com/krep35288/blob/main/docs/new-api/engine/nav.md)
+- [engine / random](https://github.com/krep35288/blob/main/docs/new-api/engine/random.md)
+- [engine / schema](https://github.com/krep35288/blob/main/docs/new-api/engine/schema.md)
+- [engine / sounds](https://github.com/krep35288/blob/main/docs/new-api/engine/sounds.md)
+- [engine / trace](https://github.com/krep35288/blob/main/docs/new-api/engine/trace.md)
+- [engine / value](https://github.com/krep35288/blob/main/docs/new-api/engine/value.md)
+- [events / cheat](https://github.com/krep35288/blob/main/docs/new-api/events/cheat.md)
+- [events / game](https://github.com/krep35288/blob/main/docs/new-api/events/game.md)
+- [input / cmd](https://github.com/krep35288/blob/main/docs/new-api/input/cmd.md)
+- [input / input](https://github.com/krep35288/blob/main/docs/new-api/input/input.md)
+- [input / motion](https://github.com/krep35288/blob/main/docs/new-api/input/motion.md)
+- [input / ragebot](https://github.com/krep35288/blob/main/docs/new-api/input/ragebot.md)
+- [lua / base](https://github.com/krep35288/blob/main/docs/new-api/lua/base.md)
+- [lua / bit](https://github.com/krep35288/blob/main/docs/new-api/lua/bit.md)
+- [lua / ffi](https://github.com/krep35288/blob/main/docs/new-api/lua/ffi.md)
+- [lua / jit](https://github.com/krep35288/blob/main/docs/new-api/lua/jit.md)
+- [lua / math](https://github.com/krep35288/blob/main/docs/new-api/lua/math.md)
+- [lua / string](https://github.com/krep35288/blob/main/docs/new-api/lua/string.md)
+- [lua / table.clear](https://github.com/krep35288/blob/main/docs/new-api/lua/table.clear.md)
+- [lua / table](https://github.com/krep35288/blob/main/docs/new-api/lua/table.md)
+- [lua / table.new](https://github.com/krep35288/blob/main/docs/new-api/lua/table.new.md)
+- [mathlib / aabb](https://github.com/krep35288/blob/main/docs/new-api/mathlib/aabb.md)
+- [mathlib / angle](https://github.com/krep35288/blob/main/docs/new-api/mathlib/angle.md)
+- [mathlib / color](https://github.com/krep35288/blob/main/docs/new-api/mathlib/color.md)
+- [mathlib / euler](https://github.com/krep35288/blob/main/docs/new-api/mathlib/euler.md)
+- [mathlib / mathlib](https://github.com/krep35288/blob/main/docs/new-api/mathlib/mathlib.md)
+- [mathlib / matrix3x4](https://github.com/krep35288/blob/main/docs/new-api/mathlib/matrix3x4.md)
+- [mathlib / quaternion](https://github.com/krep35288/blob/main/docs/new-api/mathlib/quaternion.md)
+- [mathlib / rect](https://github.com/krep35288/blob/main/docs/new-api/mathlib/rect.md)
+- [mathlib / transform](https://github.com/krep35288/blob/main/docs/new-api/mathlib/transform.md)
+- [mathlib / vector](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vector.md)
+- [mathlib / vector2](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vector2.md)
+- [mathlib / vector4d](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vector4d.md)
+- [mathlib / vectoraligned](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vectoraligned.md)
+- [mathlib / vmatrix](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vmatrix.md)
+- [mathlib / vplane](https://github.com/krep35288/blob/main/docs/new-api/mathlib/vplane.md)
+- [networking / http](https://github.com/krep35288/blob/main/docs/new-api/networking/http.md)
+- [networking / netchan](https://github.com/krep35288/blob/main/docs/new-api/networking/netchan.md)
+- [networking / protobuf](https://github.com/krep35288/blob/main/docs/new-api/networking/protobuf.md)
+- [networking / websocket](https://github.com/krep35288/blob/main/docs/new-api/networking/websocket.md)
+- [rendering / esp](https://github.com/krep35288/blob/main/docs/new-api/rendering/esp.md)
+- [rendering / indicators](https://github.com/krep35288/blob/main/docs/new-api/rendering/indicators.md)
+- [rendering / panorama](https://github.com/krep35288/blob/main/docs/new-api/rendering/panorama.md)
+- [rendering / particles](https://github.com/krep35288/blob/main/docs/new-api/rendering/particles.md)
+- [rendering / projection](https://github.com/krep35288/blob/main/docs/new-api/rendering/projection.md)
+- [rendering / render](https://github.com/krep35288/blob/main/docs/new-api/rendering/render.md)
+- [rendering / ui](https://github.com/krep35288/blob/main/docs/new-api/rendering/ui.md)
+- [rendering / view](https://github.com/krep35288/blob/main/docs/new-api/rendering/view.md)
+- [runtime / cloud](https://github.com/krep35288/blob/main/docs/new-api/runtime/cloud.md)
+- [runtime / events](https://github.com/krep35288/blob/main/docs/new-api/runtime/events.md)
+- [runtime / hwmon](https://github.com/krep35288/blob/main/docs/new-api/runtime/hwmon.md)
+- [runtime / log](https://github.com/krep35288/blob/main/docs/new-api/runtime/log.md)
+- [runtime / time](https://github.com/krep35288/blob/main/docs/new-api/runtime/time.md)
+- [runtime / utils](https://github.com/krep35288/blob/main/docs/new-api/runtime/utils.md)
+
+Source archive SHA-256: `03baf00bab560b33ff851579800e45a310b1c91d8090677a45d58c4d8db5ef65`.
+
+To publish, copy the contents of this folder into your documentation repository, including `README.md` and `docs/`. No GitHub token, DLL or config is included.
