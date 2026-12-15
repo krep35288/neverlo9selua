@@ -74,7 +74,3 @@ Converted from the supplied `docs.zip`. API pages marked reference-only are not 
 - [runtime / log](https://github.com/krep35288/blob/main/docs/new-api/runtime/log.md)
 - [runtime / time](https://github.com/krep35288/blob/main/docs/new-api/runtime/time.md)
 - [runtime / utils](https://github.com/krep35288/blob/main/docs/new-api/runtime/utils.md)
-
-Source archive SHA-256: `03baf00bab560b33ff851579800e45a310b1c91d8090677a45d58c4d8db5ef65`.
-
-To publish, copy the contents of this folder into your documentation repository, including `README.md` and `docs/`. No GitHub token, DLL or config is included.
